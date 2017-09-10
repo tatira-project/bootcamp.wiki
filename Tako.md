@@ -4,4 +4,7 @@ This is your wiki page to practice. Start learning the markdown basic tags, git 
 
 and have no fear!
 
-#12345678
+
+Hello Im Scratchy/Tako
+Im better then Pizza/Mrcool
+tatira is bad compaerd 2 oblivion XD lel
