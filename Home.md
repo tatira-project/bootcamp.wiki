@@ -4,7 +4,8 @@
 1. git 2.14 (windows with git bash) - [Details](https://git-scm.com/)
 1. Create SSH key - [Details](https://help.github.com/articles/connecting-to-github-with-ssh/)
 1. Member to tatira-project (check with Daniel to add SSH public key)
-1. https://github.com/tatira/bootcamp.wiki.git
+1. Once you are the member of tatira-project
+   https://github.com/tatira-project/bootcamp.wiki.git
 
 ## Front End Development Tools
 1. Install nodejs
