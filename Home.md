@@ -2,11 +2,14 @@
 
 ## Source Code Control System
 1. git 2.14 (windows with git bash) - [Details](https://git-scm.com/)
-1. Create SSH key - [Details](https://help.github.com/articles/connecting-to-github-with-ssh/)
-1. Member to tatira-project (check with Daniel to add SSH public key)
-1. Once you are the member of tatira-project
-   git@github.com:tatira-project/bootcamp.wiki.git
-
+1. Create SSH key - [Details](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#platform-windows)
+   1. On step 4, just hit enter for no passphrase
+1. Add to be a member of tatira-project (check with Daniel to add SSH public key)
+1. Test your git connection: ssh -T git@github.com
+1. Once you are the member of tatira-project, you can pull the wiki repo to play with:
+```
+   git clone git@github.com:tatira-project/bootcamp.wiki.git
+```
 ## Front End Development Tools
 1. Install nodejs
 node v6.11.2 npm 3.10.10 - [Details](https://nodejs.org/en/)
